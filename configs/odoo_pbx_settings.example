@@ -1,0 +1,14 @@
+# Odoo PBX / Asterisk integration settings (placeholders)
+
+PBX_HOST=ASTERISK_IP
+PBX_PORT=5038
+PBX_USERNAME=AMI_USER
+PBX_PASSWORD=AMI_PASSWORD
+
+SIP_DOMAIN=ASTERISK_SIP_DOMAIN
+SIP_TRANSPORT=udp
+
+# User mapping examples
+# ODOO_USER_EMAIL=EXTENSION
+USER_1_EMAIL=user1@example.com:EXT_SALES
+USER_2_EMAIL=user2@example.com:EXT_ADMIN

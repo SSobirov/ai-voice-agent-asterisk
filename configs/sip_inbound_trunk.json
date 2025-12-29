@@ -1,0 +1,7 @@
+{
+  "trunk": {
+    "name": "inbound trunk",
+    "numbers": ["E164_NUMBER_1", "E164_NUMBER_2"],
+    "krisp_enabled": true
+  }
+}

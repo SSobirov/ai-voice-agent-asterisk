@@ -1,0 +1,19 @@
+{
+  "dispatchRule": {
+    "rule": {
+      "dispatchRuleIndividual": {
+        "roomPrefix": "call-"
+      }
+    },
+    "trunkIds": [
+      "ST_YOUR_TRUNK_ID"
+    ],
+    "roomConfig": {
+      "agents": [
+        {
+          "agentName": "AGENT_NAME"
+        }
+      ]
+    }
+  }
+}

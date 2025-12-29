@@ -1,0 +1,9 @@
+{
+  "trunk": {
+    "name": "outbound_trunk_asterisk",
+    "address": "ASTERISK_IP:5060",
+    "numbers": ["E164_NUMBER_1", "E164_NUMBER_2"],
+    "auth_username": "YOUR_SIP_USER",
+    "auth_password": "YOUR_SIP_PASSWORD"
+  }
+}

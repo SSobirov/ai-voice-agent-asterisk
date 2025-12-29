@@ -1,0 +1,23 @@
+; Example dialplan (placeholders only)
+
+[from-provider]
+; Match any DID from provider and forward to LiveKit SIP
+exten => _X.,1,NoOp(Inbound call from provider)
+ same => n,Set(CALLERID(num)=${CALLERID(num)})
+ same => n,Dial(PJSIP/livekit-sip-endpoint/sip:${EXTEN}@LIVEKIT_SIP_HOST,30)
+ same => n,Hangup()
+
+[from-livekit]
+; Calls coming from LiveKit SIP to internal managers
+exten => EXT_SALES,1,NoOp(Transfer to sales manager)
+ same => n,Dial(PJSIP/manager-EXT_SALES,30)
+ same => n,Hangup()
+
+exten => EXT_ADMIN,1,NoOp(Transfer to administrator)
+ same => n,Dial(PJSIP/manager-EXT_ADMIN,30)
+ same => n,Hangup()
+
+[from-internal]
+; Optional: internal calls
+exten => _X.,1,Dial(PJSIP/${EXTEN},30)
+ same => n,Hangup()
